@@ -1,0 +1,453 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #FFFFCC;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 200px;
+}
+
+/* top navbar */
+nav.top-navbar {
+    background-color: #CCFFFF;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+nav.top-navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-around;
+}
+
+nav.top-navbar ul li {
+    flex: 1;
+    text-align: center;
+}
+
+nav.top-navbar ul li a {
+    display: block;
+    padding: 15px 0;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+nav.top-navbar ul li a:hover {
+    background-color: lightblue;
+    color: white;
+}
+
+
+/* lifelong learning */
+.container {
+    text-align: center;
+    width:70%;
+    margin: auto;
+    margin-top: 100px;
+    background-color: #FFCCCC;
+    padding: 20px;
+    border-radius: 50px;
+}
+
+.container img {
+    width: 100%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.container h1 {
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: white;
+    font-size: 65px;
+    letter-spacing: 5px;
+}
+
+.container p {
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-size: 30px;
+    margin-bottom: 80px;
+}
+
+
+/* about */
+.container1 {
+    text-align: center;
+    width:85%;
+    margin: auto;
+    margin-top: 50px;
+    padding: 10px;
+}
+
+.container1 img {
+    width: 1000px;
+    height: 600px;
+    object-fit: cover; 
+    margin-top: 70px;
+    margin-bottom: 20px;
+    justify-content: center;
+    border-radius: 15px;
+}
+
+.container1 h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    font-size: 40px;
+}
+
+.container1 p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: left;
+    font-size: large;
+    line-height: 1.5;
+}
+
+.container1 li {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: left;
+    color: black;
+    line-height: 2;
+    font-size: medium;
+}
+
+
+/* contact.html */
+.container2 {
+    text-align: center;
+    width:85%;
+    margin: auto;
+    margin-top: 50px;
+    padding: 10px;
+}
+
+.contact h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    font-size: 40px;
+}
+
+.contact p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    font-size: large;
+    line-height: 2;
+    max-width: 1000px;
+    margin: auto;
+    margin-top: 40px;
+}
+
+.team-members {
+    width: 90%;
+    margin: auto;
+    margin-bottom: 100px;
+    padding: 10px;
+}
+
+details {
+    width: 300px;
+    margin: auto;
+    margin-top: 50px;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    background: #FFCCCC;
+    box-shadow: 0 4px 8px 0;
+}
+
+details summary{
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer; 
+    list-style: none; /* remove triangle*/
+}
+
+details a {
+    text-decoration: none;
+    color: grey;
+}
+
+details a:hover {
+    color: #CCFFFF;
+}
+
+details p {
+    text-align: left;
+    margin: 10px;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #333;
+}
+
+/* feedback.html*/
+.feedback {
+    width:85%;
+    margin: auto;
+    margin-top: 50px;
+    padding: 10px;
+}
+
+.feedback h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    font-size: 40px;
+}
+
+.feedback p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    font-size: large;
+    line-height: 2;
+    max-width: 1000px;
+    margin: auto;
+    margin-top: 40px;
+}
+
+.container3 {
+    width: 90%;
+    margin: auto;
+    border-radius: 20px;
+    background-color: #FFCCCC;
+    margin-top: 50px;
+    padding: 40px;
+    cursor: auto;    
+}
+
+input[type="text"],
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px;
+    box-sizing: border-box;
+    border-radius: 5px;
+    border: 1px solid grey;
+}
+
+input[type="email"],
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px;
+    box-sizing: border-box;
+    border-radius: 5px;
+    border: 1px solid grey;
+}
+
+input[type="submit"] {
+    width: 40%;
+    padding: 12px;
+    background-color: #CCFFFF;
+    color: black;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+    margin-top: 20px;
+    font-size: medium;
+}
+
+input[type="submit"]:hover {
+    background-color: lightblue;
+    color: white;
+}
+
+input[type="reset"] {
+    width: 40%;
+    padding: 12px;
+    background-color: #CCFFFF;
+    color: black;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+    margin-top: 20px;
+    font-size: medium;
+}
+
+input[type="reset"]:hover {
+    background-color: lightblue;
+    color: white;
+}
+
+
+/* learning resources */
+html {
+    scroll-behavior: smooth;
+}
+
+.bookmark {
+    background-color: #CCFFFF;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+.bookmark ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-around;
+}
+
+.bookmark ul li {
+    flex: 1;
+    text-align: center;
+}
+
+.bookmark ul li a {
+    display: block;
+    padding: 15px 0;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.bookmark ul li a:hover {
+    background-color: lightblue;
+    color: white;
+}
+
+.container4 {
+    width:100%;
+    margin: auto;
+    margin-top: 50px;
+    padding: 10px;
+}
+
+.container4 h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    font-size: 40px;
+}
+
+.container4 p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    font-size: large;
+    line-height: 2;
+    max-width: 1000px;
+    margin: auto;
+    margin-top: 40px;
+}
+
+.column {
+    display: flex;              
+    align-items: center;          
+    background: #FFCCCC;          
+    border-radius: 15px;         
+    padding: 20px;
+    margin: auto;
+    max-width: 1000px;             
+    box-shadow: 0 4px 12px 0;
+    font-family: Arial, sans-serif;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.resource-logo {
+    flex: 1;
+    text-align: center;
+}
+
+.resource-logo img {
+    max-width: 150px;           
+    height: auto;
+}
+
+.resource-content {
+    flex: 3;
+}
+
+.resource-content h2 {
+    margin-top: 0;
+    scroll-margin-top: 80px;
+}
+
+.resource-content ul {
+    padding: 0;
+}
+
+.resource-content li {
+    margin: 8px;
+    line-height: 1.6;
+}
+
+.container4 a{
+    color: blue;
+    text-decoration: none;
+}
+
+.container4 a:hover {
+    text-decoration: underline;
+}
+
+
+/* get started btn */
+a.btn {
+    background-color: #CCFFFF;
+    color: black;
+    padding: 25px;
+    font-size: 20px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+a.btn:hover {
+    background-color: lightblue;
+    color: white;
+    cursor: pointer;
+}
+
+
+/* get started */
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 row */
+    gap: 150px; /* distant between card to card */
+    max-width: 900px;
+    margin: auto; /* medium */
+}
+
+.card {
+    box-shadow: 0 4px 8px 0;
+    max-width: 600px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #FFCCCC;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    display: block;
+}
+
+.card p {
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+}
+
+.card a.button {
+    color: black;
+    background-color: #CCFFFF;
+    text-align: center;
+    padding: 10px;
+    display: inline-block;
+    text-decoration: none;
+    width: 100%;
+}
+
+.card a.button:hover {
+    background-color: lightblue;
+    color: white;
+    cursor: pointer;
+}
+
+
